@@ -1,0 +1,812 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.body{
+    /* background-color: #A8A492; */
+    background-color: lightseagreen;
+}
+
+.navbar{
+    /* display: flex;
+    justify-content: center; */
+    /* background-color: #524646; */
+    background-color: #212529;
+    padding-left: 10px;
+    color: white;
+    font-size: 13px;
+    transition:color 0.8s ease;
+}
+
+.head:hover{
+    color: lightblue;
+    animation: bounce 0.5s
+}
+
+@keyframes bounce {
+    0%   { transform: translateY(0); }
+    30%  { transform: translateY(-10px); }
+    50%  { transform: translateY(0); }
+    70%  { transform: translateY(-5px); }
+    100% { transform: translateY(0); }
+}
+
+.f-div{
+    display: flex;
+    height: 400px;
+    /* background-color: lightseagreen; */
+    
+}
+
+.imag{
+    background-color: white;
+    border-radius: 40%;
+    height: 290px;
+    margin-top: 50px;
+    margin-left: 70px;
+    transition: transform 0.5s ease, border-radius 0.5s ease
+}
+
+.imag:hover{
+    transform: scale(1);
+    border-radius: 50%;
+    /* border:1px solid  black; */
+}
+
+
+.con-div{
+    background-color: white;
+    margin-top: 50px;
+    margin-left: 155px;
+    padding: 20px;
+    width: 100vh;
+    height: 35vh;
+    text-align: center;
+    border-radius: 10px;
+    transition: background-color 0.5s ease, box-shadow 0.5s ease;
+
+}
+.con-div:hover{
+    box-shadow: 0px 8px 10px rgba(0,0,0,0.3);
+    background-color: transparent;
+}
+
+.div-head{
+    font-size: 25px;
+    padding: 10px;
+    margin-bottom: 10px;
+    color: #524646;
+    text-shadow: 2px 2px 4px #A8A492;
+}
+
+.para{
+    color: #524646;
+    font-size: 22px;
+}
+
+
+/* skills */
+
+.skills-head{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* color: #524646; */
+    color: white;
+    margin-top: 50px;
+}
+
+.div-skills{
+    display: flex;
+    justify-content: center;
+    color: #524646;
+    height: 70px;
+}
+
+.img-div{
+    margin-left: 10px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.react {
+    margin-top: 10px;
+    width: 30px;
+    height: 30px;
+    animation: spin 5s linear infinite;
+}
+
+@keyframes spin {
+    from { transform: rotate(0deg); }
+    to   { transform: rotate(360deg); }
+}
+
+
+/* .expressjs{
+    margin-top: 10px;
+    width: 22px;
+    height: 33px;
+    margin-left: 15px;
+    transition: all 0.3s ease;
+
+} */
+
+.html{
+    width: 22px;
+    height: 33px;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+
+}
+
+.css{
+    width: 26px;
+    height: 36px;
+    margin-top: 10px;
+    transition: all 0.3s ease;
+}
+
+.bootstrap{
+    width: 27px;
+    height: 38px;
+    margin-top: 10px;
+    transition: all 0.3s ease;
+}
+
+.nodejs{
+    width: 23px;
+    height: 35px;
+    margin-top: 15px;
+    transition: all 0.3s ease;
+    background: linear-gradient(to right, lightgreen);
+    border-radius: 25%;
+}
+
+.img-div-node{
+    margin-left: 25px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.expressjs{
+    margin-top: 14px;
+    margin-left: 7px;
+    width: 25px;
+    height: 35px;
+    transition: all 0.3s ease;
+}
+
+.python{
+    width: 27px;
+    height: 37px;
+    margin-top: 13px;
+    margin-left: 9px;
+    transition: all 0.3s ease;
+}
+
+.html:hover,
+.css:hover,
+.nodejs:hover,
+.python:hover,
+.bootstrap:hover,
+.expressjs:hover {
+    height: 60px;
+    width: 80px;
+}
+
+.img-div-mongodb{
+    margin-left: 10px;
+    text-align: center;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+}
+
+.mongodb{
+    width: 40px;
+    height: 40px;
+    transition: all 0.3s ease;
+    /* margin-bottom: 10px; */
+}
+.mongodb:hover{
+    height: 60px;
+    width: 70px;
+}
+
+.img-div-js{
+    margin-left: 10px;
+    text-align: center;
+    transition: all 0.3s ease;
+    /* width: 40px; */
+    /* background-color: #333; */
+}
+
+.js{
+    margin-top: 14px;
+    width: 35px;
+    height: 39px;
+    margin-left: 15px;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+.js:hover{
+    height: 50px;
+    width: 60px;
+}
+
+
+/*-------- project------------- */
+
+.card{
+    display: flex;
+    flex-direction: column;   
+    justify-content: center;  
+    margin-top: 90px;
+    border-bottom: 3px solid gray;
+}
+
+.card-h{
+    text-align: center;
+    padding: 10px;
+    color: #524646;
+    /* color: white; */
+    /* font-size: 50px; */
+}
+
+.pro-div{
+    background-color: white;
+    padding-top:30px;
+    padding-bottom:30px;
+    display: flex;
+    flex-wrap: wrap;       
+    justify-content: center; 
+    gap: 20px; 
+}
+
+.pro-div1{
+    margin: 40px;
+    margin-top: 10px;
+    text-align: center;
+    width: 400px;
+    height: 540px;
+    border-radius: 10px;
+    border: 1px  solid gray;
+    box-shadow: 1px 3px 4px black;
+    padding-bottom:5px ;
+    overflow-y: auto;
+    overflow-x: hidden; 
+    scrollbar-width: none;      
+    -ms-overflow-style: none;    
+    transition: transform 0.3s ease, box-shadow 0.3s ease
+}
+.pro-div1:hover{
+    transform: scale(1.05);
+    box-shadow: 3px 6px 12px rgba(0,0,0,0.4);
+}
+
+.skill-img{
+    height: 220px;
+    width: 400px;
+    border-radius: 10px;
+}
+
+.pro-head{
+    margin-top: 15px;
+}
+.pro-p{
+    margin-top: 20px;
+    padding: 5px;
+}
+.pro-btn{
+    margin-top: 40px;
+    background-color: blue;
+    color: white;
+    padding: 4px;
+    height: 34px;
+    width: 60px;
+    border: none;
+    border-radius: 3px;
+    font-size: 14px;
+    font-weight: bold;
+}
+.pro-btn:hover{
+    background-color: lightgrey;
+}
+
+.pro-a{
+    color: white;
+    text-decoration: none;
+}
+
+
+/* about */
+
+.about-card{
+    /* display: flex; */
+    /* justify-content: center; */
+    text-align: center;
+    margin-top: 10px;
+    display: flex;
+    flex-wrap: wrap;       
+    /* justify-content: center;  */
+    gap: 50vh;
+}
+
+.about-inner{
+    padding: 30px;
+    /* color: #524646; */
+    color: white;
+    width: 600px;
+}
+
+.about-h{
+    font-size: 35px;
+    /* color: #524646; */
+    color: white;
+    text-shadow: 2px 6px 8px black;
+}
+
+.about-p{
+    padding-top: 10px;
+    font-size: 20px;
+    /* color: #524646; */
+    color: white;
+    /* text-shadow: 2px 6px 8px black; */
+}
+
+.about-q{
+    margin-top: 15px;
+    font-size: 34px;
+    /* color: #524646; */
+    color: white;
+    text-shadow: 2px 6px 8px black;
+}
+
+.quote{
+    padding-top: 10px;
+    font-size: 25px;
+    /* color: #524646; */
+    color: white;
+    /* text-shadow: 2px 6px 8px black; */
+}
+
+.quote::before {
+    content: "“";
+    font-size: 38px;
+    font-weight:bolder;
+    padding-right: 2px;
+}
+
+.quote::after {
+    content: "”";
+    font-weight:bolder;
+    font-size: 38px;
+    padding-right: 2px;
+}
+
+.quote-owner{
+    margin-left: 290px;
+    font-size: 25px;
+    /* color: #524646; */
+    color: white;
+    font-weight: bold;
+    text-shadow: 2px 6px 8px black;
+}
+.quote-owner::before {
+    content: "~";
+    font-size: 38px;
+    font-weight:bolder;
+    padding-right: 2px;
+}
+
+
+/* lets connect */
+
+.connect-card{
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+    height: 100px;
+}
+
+.connect-head{
+    color: white;
+    font-size: 35px;
+    text-shadow: 2px 6px 8px black;
+}
+
+.icon-div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin: 40px;
+}
+
+.linkedin-icon{
+    font-size: 70px; 
+    color: #0A66C2;
+}
+
+.Github-icon{
+    font-size: 70px; 
+    color: #24292E;
+}
+
+/* footer */
+
+.text-muted{
+    display: flex;
+    display: flex;
+    flex-direction: column;   
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+}
+
+
+.f-icon{
+    font-size: 40px;
+    color: darkgray;
+    display: flex;
+    margin-right: 20px;
+}
+
+
+
+
+
+
+/* Light Mode */
+
+body {
+    background-color: lightseagreen;
+    color: #212529;
+    transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+.mode-btn {
+    margin-right: 20px;
+    padding: 6px 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+
+/* dark and light mode */
+
+
+/* Dark Mode */
+
+body.dark-mode {
+    background-color: #121212;
+    color: white;
+}
+
+/* Main background */
+
+body.dark-mode .body {
+    background-color: #121212;
+}
+
+/* Intro section */
+
+body.dark-mode .con-div {
+    background-color: #1e1e1e;
+    color: white;
+}
+
+body.dark-mode .div-head {
+    color: white;
+    text-shadow: none;
+}
+
+body.dark-mode .para {
+    color: #dddddd;
+}
+
+/* Skills */
+
+body.dark-mode .skills-head {
+    color: white;
+}
+
+/* Projects */
+
+body.dark-mode .card {
+    background-color: #121212;
+    border-color: #444;
+}
+
+body.dark-mode .card-h {
+    color: white;
+}
+
+body.dark-mode .pro-div {
+    background-color: #1e1e1e;
+}
+
+body.dark-mode .pro-div1 {
+    background-color: #2a2a2a;
+    color: white;
+    border-color: #555;
+}
+
+body.dark-mode .pro-head {
+    color: white;
+}
+
+body.dark-mode .pro-p {
+    color: #dddddd;
+}
+
+/* About */
+
+body.dark-mode .about-card {
+    background-color: #121212;
+}
+
+body.dark-mode .about-inner {
+    color: white;
+}
+
+/* Footer */
+
+body.dark-mode .footer {
+    background-color: #000 !important;
+}
+
+
+
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+
+/* Tablets and smaller screens */
+
+@media screen and (max-width: 1024px) {
+
+    .f-div {
+        height: auto;
+        align-items: center;
+        justify-content: center;
+        gap: 40px;
+        padding: 40px 20px;
+    }
+
+    .imag {
+        margin: 0;
+        width: 250px;
+        height: 250px;
+    }
+
+    .con-div {
+        margin: 0;
+        width: 60%;
+        height: auto;
+    }
+
+    .para {
+        font-size: 18px;
+    }
+
+    .about-card {
+        gap: 40px;
+        justify-content: center;
+    }
+
+    .connect-card {
+        margin-top: 30px;
+    }
+}
+
+
+/* Mobile Devices */
+
+@media screen and (max-width: 768px) {
+
+    /* Navbar */
+
+    .navbar {
+        padding: 10px;
+    }
+
+
+    /* Introduction Section */
+
+    .f-div {
+        flex-direction: column;
+        height: auto;
+        padding: 30px 20px;
+    }
+
+    .imag {
+        width: 220px;
+        height: 220px;
+        margin: 0;
+    }
+
+    .con-div {
+        width: 100%;
+        height: auto;
+        margin: 20px 0 0 0;
+        padding: 20px;
+    }
+
+    .div-head {
+        font-size: 22px;
+    }
+
+    .para {
+        font-size: 17px;
+    }
+
+
+    /* Skills */
+
+    .skills-head {
+        margin-top: 30px;
+        font-size: 30px;
+    }
+
+    .div-skills {
+        flex-wrap: wrap;
+        height: auto;
+        padding: 10px;
+        gap: 10px;
+    }
+
+
+    /* Projects */
+
+    .card {
+        margin-top: 50px;
+    }
+
+    .pro-div {
+        flex-direction: column;
+        align-items: center;
+        padding: 20px 10px;
+    }
+
+    .pro-div1 {
+        width: 90%;
+        height: auto;
+        margin: 20px 0;
+        overflow: visible;
+    }
+
+    .skill-img {
+        width: 100%;
+        height: auto;
+    }
+
+
+    /* About Section */
+
+    .about-card {
+        flex-direction: column;
+        gap: 20px;
+        align-items: center;
+    }
+
+    .about-inner {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .about-p {
+        font-size: 17px;
+    }
+
+    .about-q {
+        font-size: 28px;
+    }
+
+    .quote {
+        font-size: 20px;
+    }
+
+    .quote-owner {
+        margin-left: 0;
+        font-size: 20px;
+        text-align: center;
+    }
+
+
+    /* Connect Section */
+
+    .connect-card {
+        margin-top: 20px;
+        height: auto;
+    }
+
+    .connect-head {
+        font-size: 30px;
+    }
+
+    .icon-div {
+        gap: 25px;
+        margin: 20px;
+    }
+
+    .linkedin-icon,
+    .Github-icon {
+        font-size: 55px;
+    }
+
+
+    /* Footer */
+
+    .footer {
+        text-align: center;
+    }
+}
+
+
+/* Small Mobile Devices */
+
+@media screen and (max-width: 480px) {
+
+    .head {
+        font-size: 18px;
+    }
+
+    .imag {
+        width: 180px;
+        height: 180px;
+    }
+
+    .con-div {
+        padding: 15px;
+    }
+
+    .div-head {
+        font-size: 20px;
+    }
+
+    .para {
+        font-size: 15px;
+    }
+
+    .skills-head {
+        font-size: 26px;
+    }
+
+    .pro-div1 {
+        width: 95%;
+    }
+
+    .pro-head {
+        font-size: 24px;
+    }
+
+    .pro-p {
+        font-size: 15px;
+    }
+
+    .about-h {
+        font-size: 28px;
+    }
+
+    .about-p {
+        font-size: 15px;
+    }
+
+    .about-q {
+        font-size: 25px;
+    }
+
+    .quote {
+        font-size: 18px;
+    }
+
+    .connect-head {
+        font-size: 26px;
+    }
+}

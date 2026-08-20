@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <title>Document</title>
+</head>
+<body class="body">
+
+    <nav class="bg-dark navbar">
+        <h3 class="head" style="font-family: 'Pacifico', cursive;">Amol Shrirame</h3>
+        
+        <button id="modeToggle" class="mode-btn">
+            <i class="fa-solid fa-moon"></i>
+        </button>
+    </nav>
+    <div class="f-div">
+        <div>
+            <img src="./img/imag.png" alt="image" class="imag">
+        </div>
+        <div class="con-div">
+            <h2 class="div-head"><u>AMOL SHRIRAME</u></h2>
+            <!-- <h4 class="div-head2">Full Stack Web Developer</h4> -->
+            <p class="para">Hi, I'm Amol Shrirame, a passionate Full Stack Web Developer and Computer Science student. I enjoy creating web applications and continuously learning new technologies. I am eager to work on real-world projects, collaborate with other developers, and improve my skills.</p>
+        </div>
+    </div>
+
+    <!-- skills -->
+
+    <h1 class="skills-head">Skills</h1>
+    <div class="div-skills">
+        <div id="react-div" class="img-div">
+            <img src="./img/react.svg" alt="" id="react" class="react" onmouseover="showReact()" onmouseout="hideReact()">
+            <!-- <h4>React</h4> -->
+        </div>
+        <div id="react-html" class="img-div">
+            <img src="./img/html.svg" alt="" id="html" class="html" onmouseover="showHtml()" onmouseout="hideHtml()">
+            <!-- <h4>HTML</h4> -->
+        </div>
+        <div id="react-CSS" class="img-div">
+            <img src="./img/css.svg" alt="" class="css" onmouseover="showcss()" onmouseout="hidecss()">
+            <!-- <h4>CSS</h4> -->
+        </div>
+        <div id="react-bootstrap" class="img-div">
+            <img src="./img/bootstrap-svgrepo-com.svg" alt="" class="bootstrap" onmouseover="showboot()" onmouseout="hideboot()">
+            <!-- <h4>bootstrap</h4> -->
+        </div>
+        <div id="react-js" class="img-div-js">
+            <img src="./img/js.svg" alt="" class="js" onmouseover="showjs()" onmouseout="hidejs()">
+            <!-- <h4>JS</h4> -->
+        </div>
+        <div id="react-nodejs" class="img-div-node">
+            <img src="./img/nodejs.svg" alt="" class="nodejs" onmouseover="shownode()" onmouseout="hidenode()">
+            <!-- <h4>Node.Js</h4> -->
+        </div>
+        <div id="react-py" class="img-div">
+            <img src="./img/py.svg" alt="" class="python" onmouseover="showpy()" onmouseout="hidepy()">
+            <!-- <h4>python</h4> -->
+        </div>
+        <div id="react-exp" class="img-div-expressjs">
+            <img src="./img/express-js.svg" alt="" class="expressjs" onmouseover="showexp()" onmouseout="hideexp()">
+            <!-- <h4>express.js</h4> -->
+        </div>
+        <div id="react-mongo" class="img-div-mongodb">
+            <img src="./img/mongodb.svg" alt="" class="mongodb" onmouseover="showmongo()" onmouseout="hidemongo()">
+            <!-- <h4>mongodb</h4> -->
+        </div>
+    </div>
+
+    <!-- project -->
+    <div class="card">
+        <h1 class="card-h">Projects</h1>
+        <div class="pro-div">
+            <div class="pro-div1">
+                <img class="skill-img" src="./img/skills swap.png" alt=""><hr>
+                <h2 class="pro-head">Skill Swap</h2>
+                <P class="pro-p">Developed a full-stack Skill Swap Platform enabling users to exchange skills, connect with others, send requests, and communicate seamlessly through a responsive interface built using Django and SQL database technologies.</P>
+                <button class="pro-btn"><a class="pro-a" href="#">View</a></button>
+            </div>
+            
+            <div class="pro-div1">
+                <img class="skill-img" src="./img/portfolio.png" alt=""><hr>
+                <h2 class="pro-head">Portfolio </h2>
+                <P class="pro-p">Developed a responsive personal portfolio website to showcase my skills, projects, and professional profile. Designed an interactive user interface using HTML, CSS, and JavaScript with sections for projects, technical skills, and contact information.</P>
+                <button class="pro-btn"><a class="pro-a" href="#">View</a></button>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- About -->
+    <div class="about-card">
+        <div class="about-inner">
+            <h1 class="about-h">About</h1>
+            <p class="about-p">Hello! I'm Amol Shrirame, a passionate Full Stack Web Developer and Computer Science student. I build responsive websites and web applications using various technologies and frameworks. Explore my portfolio to see my projects, skills, and work.</p>
+            <h2 class="about-q">My Favourite Quote</h2>
+            <p class="quote">It always seems impossible until it’s done.</p>
+            <p class="quote-owner">Nelson Mandela</p>
+        </div>
+        
+        <!-- linkedin -->
+
+        <div class="connect-card">
+            <div>
+                <h2 class="connect-head">Let's Connect</h2>
+                <div class="icon-div">
+                    <div>
+                        <a href="https://www.linkedin.com/in/amol-shrirame-60b650275/">
+                            <i class="fa-brands fa-square-linkedin  linkedin-icon"></i>
+                        </a>
+                    </div>
+
+                    <div>
+                        <a href="https://github.com/amolshriram">
+                            <i class="fa-brands fa-square-github Github-icon" ></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+
+    
+
+    <footer class="footer mt-auto py-3 bg-dark">
+        <div class="container">
+            <span class="text-muted">
+                <h4>Amol Shrirame</h3>
+                <p>Mern Developer | Student | Leaner |</p>
+                <p>Amol Shrirame © Copyright 2026</p>
+                <div>
+                    <a href="https://github.com/amolshriram">    
+                        <i class="fa-brands fa-square-linkedin f-icon"></i>
+                    </a>
+
+                    <a href="https://github.com/amolshriram">
+                        <i class="fa-brands fa-square-github f-icon" ></i>
+                    </a>
+                </div>
+            </span>
+        </div>
+    </footer>
+</body>
+<script src="app.js"></script>
+</html>
